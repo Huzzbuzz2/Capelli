@@ -38,7 +38,7 @@ theorem natDegree_factor_sub {m : ℕ} (hm : 0 < m) (b : K) :
     exact lt_of_le_of_lt (natDegree_C_mul_X_pow_le _ _) (by omega)
   rw [natDegree_add_C, natDegree_sub_eq_left_of_natDegree_lt hlt, natDegree_X_pow]
 
--- Step 3: the reducible direction.
+/- Step 3: the reducible direction.
 theorem not_irreducible_X_pow_sub_C_neg_four {n : ℕ} (hn : 4 ∣ n) (hn0 : n ≠ 0) (b : K) :
     ¬ Irreducible (X ^ n - C (-4 * b ^ 4)) := by
   obtain ⟨m, rfl⟩ := hn
